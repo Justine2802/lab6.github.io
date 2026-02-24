@@ -1,0 +1,97 @@
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f6f9;
+    }
+
+    header {
+        background-color: #008080;
+        color: white;
+        padding: 15px;
+        display: flex;
+        align-items: center;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+    }
+
+    th {
+        background-color: #008080;
+        color: white;
+    }
+
+    tr:hover {
+        background-color: #f1f5f9;
+        cursor: pointer;
+    }
+
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.5);
+    }
+
+    .modal-content {
+        background: white;
+        margin: 5% auto;
+        padding: 20px;
+        width: 30%;
+        border-radius: 8px;
+        position: relative;
+    }
+
+    .modal img {
+        display: block;
+        margin: 0 auto 15px auto;
+        width: 150px;
+    }
+
+    .close {
+        position: absolute;
+        right: 15px;
+        top: 10px;
+        font-size: 22px;
+        cursor: pointer;
+    }
+    
+    .table-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+    .rating {
+        color: #f59e0b;
+    }
